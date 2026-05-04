@@ -1,0 +1,501 @@
+Date,Region,Product,Quantity,UnitPrice,StoreLocation,CustomerType,Discount,TotalPrice,PaymentMethod,Promotion,Returned
+2024-10-16,West,Laptop,9,423.9,Store A,Retail,0.0,3815.1,Cash,,1
+2023-08-12,West,Phone,33,424.1,Store B,Wholesale,0.15,11896.005,Online,,1
+2025-04-05,East,Laptop,7,432.21,Store A,Retail,0.15,2571.6495,Online,SAVE10,0
+2025-04-06,East,Laptop,45,875.74,Store A,Wholesale,0.15,33497.055,Cash,,0
+2024-12-22,West,Laptop,29,586.28,Store C,Wholesale,0.1,15301.908,Online,,0
+2024-01-15,West,Desk,39,445.6,Store C,Wholesale,0.0,17378.4,Cash,,0
+2024-10-17,South,Monitor,25,448.78,Store B,Wholesale,0.0,11219.5,Cash,,0
+2024-08-03,South,Tablet,5,173.06,Store C,Retail,0.05,822.035,Gift Card,,0
+2025-02-03,Central,Chair,2,321.09,Store B,Retail,0.15,545.853,Gift Card,WINTER15,0
+2023-06-13,East,Monitor,9,756.72,Store A,Retail,0.0,6810.48,Gift Card,,0
+2024-11-29,West,Tablet,1,482.45,Store C,Retail,0.15,410.0825,Credit Card,FREESHIP,0
+2024-05-27,East,Monitor,17,282.4,Store A,Wholesale,0.1,4320.72,Online,,0
+2025-03-08,Central,Tablet,5,210.99,Store B,Retail,0.0,1054.95,Cash,,0
+2023-03-22,East,Laptop,35,1154.82,Store A,Wholesale,0.05,38397.765,Online,SAVE10,0
+2024-09-13,South,Desk,47,400.43,Store B,Wholesale,0.05,17879.1995,Credit Card,,0
+2023-05-04,North,Phone,50,447.11,Store A,Wholesale,0.05,21237.725,Debit Card,FREESHIP,0
+2025-05-30,East,Phone,10,416.92,Store A,Retail,0.0,4169.2,Debit Card,,0
+2024-02-21,North,Phone,2,133.34,Store B,Retail,0.05,253.346,Debit Card,,0
+2023-04-22,South,Phone,2,343.72,Store B,Retail,0.15,584.324,Credit Card,WINTER15,0
+2023-02-21,East,Chair,7,211.68,Store A,Retail,0.05,1407.672,Online,WINTER15,0
+2023-03-02,North,Phone,49,626.52,Store B,Wholesale,0.15,26094.558,Online,,0
+2025-01-05,South,Desk,6,62.58,Store A,Retail,0.1,337.932,Online,FREESHIP,0
+2025-05-23,North,Chair,20,178.53,Store B,Wholesale,0.15,3035.01,Cash,FREESHIP,0
+2024-08-15,West,Chair,18,286.24,Store B,Wholesale,0.05,4894.704,Debit Card,,0
+2023-05-15,South,Monitor,41,847.38,Store B,Wholesale,0.0,34742.58,Cash,,0
+2023-09-29,East,Laptop,9,948.01,Store A,Retail,0.05,8105.4855,Credit Card,,0
+2024-10-31,West,Chair,21,61.75,Store B,Wholesale,0.0,1296.75,Cash,,0
+2023-10-06,South,Phone,21,597.94,Store B,Wholesale,0.15,10673.229,Online,,0
+2024-03-09,North,Monitor,8,549.63,Store B,Retail,0.1,3957.336,Gift Card,SAVE10,1
+2023-03-19,West,Tablet,7,168.43,Store A,Retail,0.0,1179.01,Credit Card,,0
+2025-03-26,North,Tablet,40,455.97,Store B,Wholesale,0.05,17326.86,Online,,0
+2023-06-08,South,Tablet,16,399.89,Store A,Wholesale,0.05,6078.328,Credit Card,,0
+2025-04-01,West,Monitor,1,755.26,Store A,Retail,0.0,755.26,Online,,0
+2024-04-16,Central,Desk,5,522.68,Store D,Retail,0.15,2221.39,Online,,0
+2024-10-18,West,Chair,5,87.32,Store D,Retail,0.15,371.11,Cash,,0
+2023-04-22,East,Chair,10,91.98,Store C,Retail,0.05,873.81,Gift Card,SAVE10,0
+2024-06-16,East,Tablet,9,480.57,Store C,Wholesale,0.15,3676.3605,Online,,0
+2024-11-10,West,Tablet,5,330.68,Store B,Retail,0.05,1570.73,Debit Card,SAVE10,0
+2024-01-24,Central,Chair,5,100.12,Store B,Retail,0.15,425.51,Debit Card,FREESHIP,0
+2023-11-26,East,Desk,3,405.54,Store A,Retail,0.0,1216.62,Gift Card,,0
+2024-09-26,Central,Phone,6,125.42,Store C,Wholesale,0.15,639.642,Credit Card,SAVE10,0
+2025-02-25,East,Laptop,4,475.44,Store C,Retail,0.1,1711.584,Online,WINTER15,0
+2025-05-31,North,Monitor,1,553.46,Store B,Retail,0.15,470.441,Gift Card,,0
+2023-05-17,West,Monitor,44,726.05,Store D,Wholesale,0.15,27154.27,Gift Card,,0
+2024-07-15,North,Desk,5,466.51,Store D,Retail,0.0,2332.55,Online,,0
+2023-10-09,West,Desk,3,161.82,Store A,Retail,0.1,436.914,Gift Card,FREESHIP,0
+2023-03-07,East,Desk,10,569.26,Store B,Retail,0.0,5692.6,Online,,0
+2024-08-12,North,Desk,31,336.79,Store B,Wholesale,0.1,9396.441,Online,,0
+2023-08-14,South,Desk,3,509.09,Store B,Retail,0.15,1298.1795,Online,,0
+2024-06-30,East,Laptop,8,504.47,Store B,Retail,0.05,3833.972,Online,SAVE10,0
+2024-04-10,Central,Phone,10,358.67,Store B,Wholesale,0.1,3228.03,Online,,1
+2023-12-25,North,Phone,1,441.73,Store D,Retail,0.05,419.6435,Cash,FREESHIP,0
+2023-04-28,South,Chair,50,61.39,Store C,Wholesale,0.15,2609.075,Credit Card,,0
+2023-04-21,Central,Chair,17,45.78,Store B,Wholesale,0.1,700.434,Credit Card,,0
+2023-04-15,South,Monitor,7,412.63,Store C,Wholesale,0.05,2743.9895,Online,,0
+2024-06-02,North,Chair,8,301.46,Store B,Retail,0.0,2411.68,Debit Card,,0
+2024-10-28,Central,Phone,5,277.27,Store B,Retail,0.0,1386.35,Debit Card,,0
+2023-10-13,South,Tablet,25,189.1,Store B,Wholesale,0.05,4491.125,Credit Card,FREESHIP,0
+2023-12-15,West,Phone,20,496.04,Store D,Wholesale,0.1,8928.72,Debit Card,FREESHIP,0
+2024-12-08,West,Desk,4,204.54,Store B,Retail,0.1,736.344,Credit Card,SAVE10,0
+2024-06-27,Central,Desk,4,98.77,Store B,Retail,0.0,395.08,Debit Card,,0
+2024-07-02,West,Tablet,38,346.78,Store A,Wholesale,0.15,11200.994,Credit Card,,0
+2023-10-31,North,Phone,9,260.68,Store A,Retail,0.15,1994.202,Credit Card,,0
+2025-02-09,Central,Desk,1,173.91,Store B,Retail,0.15,147.8235,Debit Card,SAVE10,0
+2023-03-08,North,Desk,5,78.55,Store C,Retail,0.0,392.75,Credit Card,,0
+2024-03-02,Central,Chair,10,415.96,Store A,Retail,0.0,4159.6,Debit Card,,0
+2024-09-16,North,Tablet,20,186.05,Store C,Wholesale,0.05,3534.95,Credit Card,FREESHIP,1
+2024-04-06,East,Monitor,2,640.55,Store A,Retail,0.15,1088.935,Credit Card,,0
+2024-10-02,Central,Monitor,5,733.84,Store A,Retail,0.05,3485.74,Credit Card,SAVE10,0
+2023-11-11,Central,Monitor,7,811.59,Store D,Retail,0.1,5113.017,Debit Card,SAVE10,0
+2023-03-24,Central,Chair,48,353.56,Store C,Wholesale,0.1,15273.792,Cash,WINTER15,0
+2025-02-22,South,Chair,22,88.5,Store A,Wholesale,0.1,1752.3,Debit Card,,0
+2024-05-18,East,Tablet,7,383.6,Store B,Retail,0.05,2550.94,Cash,SAVE10,0
+2025-04-13,North,Monitor,9,732.7,Store A,Retail,0.0,6594.3,Cash,,0
+2024-04-18,South,Desk,18,182.22,Store B,Wholesale,0.0,3279.96,Online,,0
+2025-06-20,North,Chair,40,20.54,Store D,Wholesale,0.1,739.44,Credit Card,SAVE10,0
+2025-05-11,East,Tablet,37,388.06,Store A,Wholesale,0.05,13640.309,Debit Card,,0
+2024-04-28,East,Phone,9,251.94,Store B,Wholesale,0.1,2040.714,Debit Card,,0
+2025-03-17,Central,Chair,8,365.43,Store A,Retail,0.0,2923.44,Debit Card,,0
+2023-12-07,East,Chair,10,170.1,Store B,Retail,0.15,1445.85,Credit Card,WINTER15,0
+2023-11-22,West,Monitor,3,511.87,Store C,Retail,0.0,1535.61,Online,,0
+2024-08-27,North,Desk,3,263.69,Store D,Retail,0.1,711.963,Gift Card,FREESHIP,0
+2024-04-25,South,Monitor,9,434.61,Store C,Retail,0.0,3911.49,Cash,,0
+2025-02-16,East,Desk,4,455.66,Store B,Retail,0.1,1640.376,Online,WINTER15,0
+2024-10-10,North,Monitor,1,376.56,Store A,Retail,0.0,376.56,Cash,,0
+2024-06-27,West,Desk,4,313.67,Store A,Retail,0.05,1191.946,Debit Card,,0
+2024-10-15,South,Phone,15,140.62,Store A,Wholesale,0.15,1792.905,Gift Card,,0
+2023-11-03,East,Monitor,35,251.46,Store A,Wholesale,0.1,7920.99,Credit Card,SAVE10,0
+2023-10-30,South,Tablet,48,415.76,Store D,Wholesale,0.15,16963.008,Credit Card,,0
+2025-02-02,Central,Desk,45,138.38,Store A,Wholesale,0.05,5915.745,Debit Card,WINTER15,0
+2025-02-24,Central,Chair,33,28.51,Store C,Wholesale,0.1,846.747,Online,WINTER15,0
+2023-10-30,East,Phone,37,602.42,Store A,Wholesale,0.15,18946.109,Gift Card,,0
+2025-04-24,Central,Tablet,9,173.49,Store A,Wholesale,0.15,1327.1985,Online,,0
+2025-01-11,East,Chair,21,232.31,Store D,Wholesale,0.1,4390.659,Cash,WINTER15,0
+2024-11-19,East,Phone,10,586.33,Store C,Retail,0.1,5276.97,Online,SAVE10,0
+2023-08-15,West,Chair,7,398.24,Store B,Wholesale,0.1,2508.912,Online,SAVE10,0
+2023-04-10,East,Phone,9,330.52,Store B,Retail,0.05,2825.946,Gift Card,,0
+2024-02-29,Central,Chair,18,194.57,Store B,Wholesale,0.15,2976.921,Credit Card,,0
+2023-04-12,East,Tablet,12,480.62,Store D,Wholesale,0.15,4902.324,Cash,,0
+2023-08-06,West,Chair,41,98.11,Store A,Wholesale,0.15,3419.1335,Credit Card,SAVE10,0
+2024-08-23,Central,Phone,3,643.14,Store B,Retail,0.1,1736.478,Gift Card,FREESHIP,0
+2023-04-23,North,Chair,16,122.47,Store A,Wholesale,0.0,1959.52,Credit Card,,0
+2023-04-27,East,Monitor,10,209.05,Store C,Retail,0.1,1881.45,Cash,,0
+2024-06-17,West,Desk,11,309.45,Store A,Wholesale,0.15,2893.3575,Online,,0
+2023-03-24,North,Desk,29,596.94,Store A,Wholesale,0.05,16445.697,Debit Card,,0
+2024-09-11,Central,Desk,18,275.14,Store A,Wholesale,0.15,4209.642,Gift Card,,0
+2025-04-27,East,Desk,3,421.49,Store A,Retail,0.0,1264.47,Online,,0
+2023-03-29,North,Laptop,40,827.43,Store C,Wholesale,0.1,29787.48,Debit Card,,0
+2025-06-13,West,Chair,27,56.96,Store D,Wholesale,0.05,1461.024,Gift Card,,0
+2024-05-08,North,Phone,7,564.84,Store D,Retail,0.15,3360.798,Online,,0
+2024-09-20,East,Monitor,22,650.81,Store B,Wholesale,0.1,12886.038,Online,FREESHIP,0
+2023-01-07,North,Phone,2,510.36,Store C,Retail,0.0,1020.72,Online,,0
+2023-12-16,South,Laptop,14,483.8,Store B,Wholesale,0.1,6095.88,Debit Card,,0
+2023-10-06,East,Desk,6,275.05,Store B,Retail,0.0,1650.3,Credit Card,,0
+2024-05-13,South,Chair,18,325.78,Store A,Wholesale,0.15,4984.434,Cash,WINTER15,0
+2023-05-03,West,Laptop,6,411.26,Store A,Retail,0.1,2220.804,Online,,1
+2023-01-20,North,Desk,5,95.65,Store B,Retail,0.0,478.25,Debit Card,,0
+2025-03-31,East,Tablet,7,343.77,Store C,Retail,0.1,2165.751,Debit Card,SAVE10,0
+2023-11-14,South,Monitor,4,786.97,Store C,Retail,0.1,2833.092,Online,SAVE10,0
+2025-04-18,North,Chair,2,86.74,Store A,Retail,0.15,147.458,Credit Card,SAVE10,0
+2025-02-11,East,Chair,25,365.02,Store C,Wholesale,0.1,8212.95,Online,,0
+2023-03-11,West,Desk,34,287.59,Store C,Wholesale,0.05,9289.157,Credit Card,FREESHIP,0
+2023-03-20,Central,Chair,7,197.14,Store A,Wholesale,0.15,1172.983,Credit Card,,0
+2023-11-26,East,Monitor,2,518.05,Store D,Retail,0.0,1036.1,Online,,0
+2024-03-24,East,Tablet,6,377.98,Store B,Retail,0.0,2267.88,Gift Card,,0
+2023-12-09,North,Laptop,10,1092.29,Store C,Retail,0.1,9830.61,Online,WINTER15,0
+2023-05-25,South,Tablet,10,237.64,Store C,Wholesale,0.05,2257.58,Credit Card,,0
+2025-04-12,West,Laptop,47,709.9,Store D,Wholesale,0.1,30028.77,Gift Card,FREESHIP,0
+2023-07-04,East,Tablet,5,440.88,Store C,Retail,0.05,2094.18,Gift Card,SAVE10,0
+2025-05-05,East,Monitor,14,288.71,Store C,Wholesale,0.15,3435.649,Debit Card,,0
+2025-04-08,West,Tablet,10,228.27,Store A,Retail,0.05,2168.565,Online,,0
+2024-06-30,Central,Phone,41,641.44,Store C,Wholesale,0.05,24984.088,Credit Card,,0
+2024-01-27,East,Chair,1,274.68,Store A,Retail,0.1,247.212,Debit Card,,0
+2023-04-16,East,Monitor,9,278.72,Store A,Retail,0.0,2508.48,Credit Card,,0
+2023-08-16,Central,Monitor,7,846.33,Store D,Retail,0.0,5924.31,Credit Card,,1
+2023-04-12,West,Tablet,3,408.36,Store C,Retail,0.0,1225.08,Credit Card,,0
+2023-03-23,South,Laptop,23,551.99,Store A,Wholesale,0.0,12695.77,Debit Card,,0
+2024-10-16,East,Tablet,37,338.52,Store A,Wholesale,0.15,10646.454,Debit Card,FREESHIP,0
+2023-01-02,South,Chair,9,401.13,Store B,Wholesale,0.05,3429.6615,Cash,,0
+2024-06-03,East,Chair,6,159.62,Store B,Wholesale,0.0,957.72,Gift Card,,0
+2024-11-03,Central,Monitor,3,736.36,Store C,Retail,0.1,1988.172,Cash,SAVE10,0
+2024-05-05,Central,Chair,7,335.4,Store A,Wholesale,0.15,1995.63,Debit Card,,0
+2023-11-14,Central,Chair,6,364.17,Store B,Retail,0.05,2075.769,Online,FREESHIP,0
+2023-10-07,East,Laptop,16,771.77,Store D,Wholesale,0.05,11730.904,Gift Card,,0
+2024-06-15,North,Phone,5,276.67,Store B,Retail,0.05,1314.1825,Gift Card,SAVE10,0
+2023-11-10,West,Desk,6,380.47,Store A,Retail,0.1,2054.538,Debit Card,WINTER15,0
+2025-03-21,North,Tablet,1,174.26,Store C,Retail,0.05,165.547,Online,,0
+2023-02-05,South,Phone,3,473.48,Store C,Retail,0.15,1207.374,Gift Card,FREESHIP,0
+2025-02-20,North,Laptop,1,975.32,Store B,Retail,0.0,975.32,Credit Card,,0
+2024-07-29,Central,Laptop,8,520.15,Store C,Retail,0.0,4161.2,Debit Card,,1
+2023-06-26,East,Tablet,27,389.63,Store A,Wholesale,0.05,9994.0095,Online,,0
+2023-11-04,West,Tablet,12,494.35,Store D,Wholesale,0.15,5042.37,Online,SAVE10,0
+2024-05-20,East,Laptop,10,405.89,Store B,Wholesale,0.05,3855.955,Debit Card,,0
+2024-05-05,Central,Chair,8,203.66,Store D,Retail,0.0,1629.28,Gift Card,,0
+2025-04-28,West,Monitor,8,737.03,Store A,Wholesale,0.05,5601.428,Debit Card,,0
+2023-06-15,West,Desk,21,141.89,Store B,Wholesale,0.15,2532.7365,Gift Card,,0
+2024-10-02,East,Phone,10,496.35,Store B,Retail,0.1,4467.15,Gift Card,SAVE10,0
+2024-07-31,Central,Laptop,18,1001.92,Store A,Wholesale,0.05,17132.832,Online,,0
+2024-05-24,East,Tablet,7,233.02,Store C,Retail,0.0,1631.14,Credit Card,,0
+2024-03-26,East,Desk,6,585.96,Store B,Retail,0.0,3515.76,Online,,0
+2024-07-29,South,Laptop,7,1084.54,Store A,Retail,0.1,6832.602,Credit Card,FREESHIP,0
+2023-06-13,Central,Monitor,8,514.17,Store C,Retail,0.0,4113.36,Credit Card,,1
+2024-02-07,Central,Chair,8,130.73,Store A,Retail,0.05,993.548,Cash,WINTER15,0
+2023-05-18,West,Tablet,4,257.76,Store C,Retail,0.0,1031.04,Debit Card,,0
+2024-04-06,South,Monitor,30,430.04,Store D,Wholesale,0.15,10966.02,Cash,,0
+2024-01-10,South,Monitor,6,718.66,Store B,Retail,0.1,3880.764,Cash,SAVE10,0
+2024-06-11,Central,Phone,10,285.01,Store B,Retail,0.1,2565.09,Debit Card,,0
+2024-12-26,East,Chair,5,337.69,Store A,Retail,0.15,1435.1825,Cash,SAVE10,0
+2023-01-28,South,Chair,8,251.33,Store C,Wholesale,0.05,1910.108,Debit Card,WINTER15,0
+2024-09-26,East,Monitor,4,192.69,Store D,Retail,0.0,770.76,Debit Card,,0
+2024-12-08,East,Laptop,3,790.88,Store B,Retail,0.1,2135.376,Online,WINTER15,0
+2024-05-04,South,Chair,48,275.54,Store A,Wholesale,0.1,11903.328,Credit Card,,0
+2023-07-16,South,Tablet,50,198.77,Store A,Wholesale,0.1,8944.65,Gift Card,,0
+2023-12-24,Central,Chair,7,346.44,Store C,Retail,0.15,2061.318,Debit Card,SAVE10,0
+2023-10-25,Central,Laptop,18,521.76,Store A,Wholesale,0.05,8922.096,Online,,0
+2024-12-13,North,Phone,4,450.87,Store C,Retail,0.0,1803.48,Cash,,0
+2025-01-04,West,Desk,46,562.97,Store A,Wholesale,0.15,22012.127,Gift Card,SAVE10,0
+2023-07-24,South,Monitor,4,538.55,Store A,Retail,0.05,2046.49,Online,,0
+2023-06-29,Central,Desk,3,563.87,Store D,Retail,0.15,1437.8685,Online,,0
+2025-06-16,South,Laptop,46,811.81,Store B,Wholesale,0.05,35476.097,Credit Card,,0
+2025-05-21,South,Chair,3,20.7,Store C,Retail,0.0,62.1,Online,,0
+2024-11-21,North,Monitor,10,448.56,Store D,Wholesale,0.05,4261.32,Online,SAVE10,0
+2024-05-03,South,Phone,5,420.35,Store A,Retail,0.05,1996.6625,Online,,0
+2024-01-04,North,Chair,5,294.57,Store A,Retail,0.1,1325.565,Debit Card,WINTER15,0
+2024-01-12,South,Chair,7,299.29,Store A,Retail,0.15,1780.7755,Online,,0
+2025-04-01,South,Chair,33,228.91,Store A,Wholesale,0.1,6798.627,Gift Card,FREESHIP,0
+2023-04-25,East,Laptop,38,725.56,Store B,Wholesale,0.1,24814.152,Credit Card,,0
+2024-05-15,East,Laptop,1,824.98,Store C,Retail,0.05,783.731,Debit Card,,0
+2023-01-23,Central,Desk,9,338.46,Store C,Wholesale,0.05,2893.833,Cash,WINTER15,0
+2024-04-28,East,Laptop,31,668.29,Store C,Wholesale,0.15,17609.4415,Gift Card,,0
+2024-01-22,West,Desk,3,595.92,Store C,Retail,0.1,1608.984,Online,WINTER15,0
+2023-08-17,West,Monitor,7,731.65,Store D,Retail,0.0,5121.55,Online,,0
+2023-10-10,Central,Laptop,1,554.57,Store C,Retail,0.0,554.57,Online,,0
+2024-04-02,West,Chair,18,320.53,Store A,Wholesale,0.15,4904.109,Debit Card,WINTER15,0
+2023-10-24,Central,Phone,20,265.97,Store B,Wholesale,0.0,5319.4,Online,,0
+2023-08-15,South,Desk,48,273.5,Store B,Wholesale,0.1,11815.2,Online,SAVE10,0
+2024-10-20,Central,Monitor,9,497.26,Store B,Retail,0.1,4027.806,Credit Card,,0
+2024-12-25,East,Laptop,7,556.43,Store A,Retail,0.05,3700.2595,Debit Card,SAVE10,0
+2024-04-05,North,Tablet,10,135.03,Store C,Retail,0.0,1350.3,Credit Card,,0
+2024-08-24,East,Monitor,5,321.91,Store B,Wholesale,0.0,1609.55,Credit Card,,0
+2025-02-03,East,Tablet,40,242.21,Store A,Wholesale,0.05,9203.98,Credit Card,,0
+2024-10-26,South,Phone,8,518.9,Store B,Retail,0.0,4151.2,Cash,,0
+2023-11-17,East,Phone,10,496.01,Store A,Retail,0.0,4960.1,Credit Card,,0
+2023-08-24,Central,Desk,36,580.91,Store B,Wholesale,0.1,18821.484,Online,,0
+2023-06-22,East,Monitor,1,531.04,Store A,Retail,0.1,477.936,Credit Card,,1
+2025-04-17,Central,Monitor,5,326.54,Store B,Wholesale,0.05,1551.065,Credit Card,,1
+2024-10-15,West,Monitor,1,191.21,Store B,Retail,0.05,181.6495,Cash,,0
+2023-10-21,Central,Laptop,11,795.73,Store C,Wholesale,0.05,8315.3785,Gift Card,SAVE10,0
+2023-09-16,South,Monitor,4,380.98,Store B,Retail,0.1,1371.528,Debit Card,,1
+2025-05-28,North,Chair,3,48.49,Store B,Retail,0.1,130.923,Debit Card,,0
+2023-12-06,Central,Chair,10,207.58,Store A,Retail,0.05,1972.01,Cash,FREESHIP,0
+2023-10-15,East,Tablet,42,174.79,Store A,Wholesale,0.15,6240.003,Credit Card,,0
+2023-03-20,East,Desk,29,460.7,Store B,Wholesale,0.0,13360.3,Online,,0
+2025-01-11,West,Laptop,10,1003.65,Store B,Retail,0.15,8531.025,Credit Card,FREESHIP,0
+2025-03-03,West,Desk,7,276.15,Store C,Retail,0.05,1836.3975,Credit Card,,0
+2023-03-29,South,Monitor,3,675.57,Store A,Retail,0.0,2026.71,Credit Card,,0
+2023-01-06,East,Tablet,9,330.8,Store C,Retail,0.1,2679.48,Cash,WINTER15,1
+2023-12-29,West,Chair,10,308.56,Store C,Wholesale,0.1,2777.04,Cash,SAVE10,0
+2023-09-06,North,Chair,2,82.72,Store B,Retail,0.0,165.44,Credit Card,,0
+2025-03-12,South,Laptop,11,465.17,Store A,Wholesale,0.05,4861.0265,Debit Card,SAVE10,0
+2025-05-11,Central,Chair,10,70.13,Store B,Retail,0.0,701.3,Online,,0
+2023-07-25,North,Desk,10,475.73,Store B,Retail,0.0,4757.3,Online,,0
+2025-03-15,North,Desk,40,45.34,Store B,Wholesale,0.1,1632.24,Debit Card,,0
+2023-08-03,South,Desk,36,109.33,Store C,Wholesale,0.05,3739.086,Online,,0
+2023-06-07,Central,Chair,37,389.02,Store A,Wholesale,0.15,12234.679,Debit Card,,0
+2023-02-07,East,Monitor,4,620.59,Store D,Retail,0.1,2234.124,Online,FREESHIP,0
+2023-02-15,West,Chair,11,19.27,Store C,Wholesale,0.05,201.3715,Credit Card,,0
+2024-06-15,West,Chair,9,76.05,Store A,Retail,0.15,581.7825,Debit Card,,0
+2023-10-30,Central,Phone,34,531.35,Store A,Wholesale,0.05,17162.605,Credit Card,,0
+2023-04-10,West,Desk,6,399.34,Store B,Retail,0.1,2156.436,Online,SAVE10,0
+2025-01-28,North,Phone,30,446.37,Store A,Wholesale,0.05,12721.545,Gift Card,WINTER15,0
+2024-02-10,West,Laptop,18,586.59,Store A,Wholesale,0.1,9502.758,Credit Card,,0
+2024-08-14,Central,Laptop,8,798.56,Store A,Retail,0.05,6069.056,Debit Card,,0
+2024-09-17,North,Desk,5,553.65,Store B,Retail,0.05,2629.8375,Credit Card,,0
+2023-11-17,South,Laptop,13,838.59,Store A,Wholesale,0.1,9811.503,Debit Card,SAVE10,0
+2024-07-04,West,Chair,25,356.0,Store D,Wholesale,0.1,8010.0,Debit Card,SAVE10,0
+2023-01-10,South,Desk,36,266.91,Store B,Wholesale,0.15,8167.446,Online,WINTER15,0
+2023-03-26,Central,Chair,8,244.09,Store A,Retail,0.1,1757.448,Credit Card,,0
+2024-06-07,North,Laptop,7,996.0,Store C,Wholesale,0.05,6623.4,Credit Card,,0
+2024-03-11,Central,Laptop,6,1082.87,Store C,Retail,0.0,6497.22,Gift Card,,0
+2023-05-01,South,Monitor,45,466.87,Store C,Wholesale,0.1,18908.235,Credit Card,,0
+2025-04-13,North,Phone,5,259.13,Store B,Retail,0.0,1295.65,Debit Card,,0
+2024-11-26,North,Tablet,3,386.54,Store C,Retail,0.05,1101.639,Cash,FREESHIP,0
+2023-11-26,Central,Tablet,7,262.57,Store C,Retail,0.05,1746.0905,Debit Card,FREESHIP,0
+2025-02-26,East,Laptop,25,844.66,Store A,Wholesale,0.15,17949.025,Credit Card,,0
+2023-04-06,East,Monitor,4,828.65,Store C,Retail,0.1,2983.14,Cash,,0
+2023-11-27,East,Tablet,48,409.66,Store B,Wholesale,0.05,18680.496,Debit Card,SAVE10,0
+2025-05-06,North,Desk,4,597.55,Store D,Retail,0.15,2031.67,Cash,,0
+2023-11-06,Central,Laptop,46,490.7,Store A,Wholesale,0.1,20314.98,Credit Card,SAVE10,0
+2024-12-17,East,Monitor,10,331.55,Store A,Retail,0.1,2983.95,Credit Card,FREESHIP,1
+2024-12-13,North,Phone,10,501.92,Store D,Wholesale,0.05,4768.24,Debit Card,FREESHIP,0
+2025-06-21,East,Desk,9,332.39,Store C,Wholesale,0.0,2991.51,Online,,0
+2024-03-26,South,Desk,18,79.41,Store C,Wholesale,0.0,1429.38,Debit Card,,0
+2024-08-26,East,Monitor,20,550.78,Store B,Wholesale,0.1,9914.04,Credit Card,,0
+2025-03-08,North,Tablet,17,404.18,Store D,Wholesale,0.05,6527.507,Credit Card,,0
+2025-03-23,East,Tablet,1,495.02,Store A,Retail,0.15,420.767,Debit Card,,0
+2025-05-31,East,Tablet,2,126.34,Store B,Retail,0.0,252.68,Debit Card,,0
+2023-02-10,Central,Tablet,7,386.69,Store B,Retail,0.0,2706.83,Online,,0
+2024-09-22,North,Laptop,25,682.12,Store A,Wholesale,0.1,15347.7,Gift Card,SAVE10,0
+2024-11-28,South,Monitor,32,257.71,Store B,Wholesale,0.1,7422.048,Credit Card,FREESHIP,1
+2024-11-13,West,Monitor,27,530.41,Store A,Wholesale,0.15,12172.9095,Online,FREESHIP,0
+2023-06-20,West,Desk,26,490.05,Store D,Wholesale,0.05,12104.235,Cash,,0
+2024-12-30,West,Tablet,3,259.72,Store B,Retail,0.0,779.16,Cash,,0
+2024-08-10,North,Chair,1,206.06,Store C,Retail,0.1,185.454,Online,FREESHIP,0
+2025-05-28,Central,Laptop,25,580.57,Store C,Wholesale,0.05,13788.5375,Credit Card,WINTER15,0
+2024-05-29,North,Monitor,8,760.24,Store A,Retail,0.1,5473.728,Cash,,0
+2023-03-30,North,Chair,34,164.15,Store A,Wholesale,0.15,4743.935,Credit Card,,0
+2025-03-05,Central,Phone,4,397.85,Store C,Retail,0.05,1511.83,Cash,,0
+2023-01-10,North,Tablet,38,493.58,Store C,Wholesale,0.1,16880.436,Online,SAVE10,0
+2023-05-26,North,Monitor,28,487.17,Store D,Wholesale,0.1,12276.684,Debit Card,,0
+2024-06-01,Central,Laptop,20,597.92,Store A,Wholesale,0.15,10164.64,Debit Card,,0
+2024-02-07,West,Chair,10,59.13,Store B,Retail,0.05,561.735,Cash,WINTER15,0
+2023-11-18,East,Phone,2,149.73,Store D,Retail,0.15,254.541,Credit Card,FREESHIP,0
+2024-12-22,North,Monitor,6,445.48,Store D,Retail,0.05,2539.236,Cash,FREESHIP,0
+2025-04-19,North,Tablet,8,158.72,Store B,Retail,0.15,1079.296,Online,WINTER15,0
+2023-03-05,Central,Monitor,46,236.31,Store A,Wholesale,0.1,9783.234,Credit Card,,0
+2023-03-18,North,Laptop,6,454.15,Store D,Retail,0.15,2316.165,Credit Card,,1
+2024-08-10,West,Desk,3,186.74,Store B,Retail,0.0,560.22,Debit Card,,0
+2024-09-20,South,Chair,5,170.12,Store A,Retail,0.1,765.54,Debit Card,FREESHIP,0
+2025-03-27,West,Chair,27,209.27,Store C,Wholesale,0.1,5085.261,Gift Card,,0
+2024-08-02,East,Chair,5,38.73,Store A,Retail,0.15,164.6025,Credit Card,,0
+2025-02-24,South,Chair,1,324.44,Store A,Retail,0.15,275.774,Credit Card,WINTER15,0
+2025-03-27,Central,Desk,6,550.97,Store D,Retail,0.0,3305.82,Credit Card,,0
+2024-08-04,East,Chair,24,86.1,Store A,Wholesale,0.0,2066.4,Gift Card,,0
+2024-09-08,East,Phone,50,197.6,Store A,Wholesale,0.15,8398.0,Credit Card,SAVE10,0
+2023-03-02,West,Laptop,9,667.55,Store D,Wholesale,0.15,5106.7575,Online,,0
+2023-04-14,East,Desk,36,400.03,Store D,Wholesale,0.0,14401.08,Debit Card,,0
+2024-12-11,West,Tablet,49,231.92,Store B,Wholesale,0.05,10795.876,Online,SAVE10,1
+2024-12-19,East,Tablet,44,203.94,Store D,Wholesale,0.1,8076.024,Cash,WINTER15,0
+2023-05-25,North,Phone,6,345.65,Store B,Retail,0.0,2073.9,Online,,0
+2023-03-11,Central,Desk,3,534.19,Store C,Retail,0.0,1602.57,Debit Card,,0
+2024-07-13,Central,Desk,33,72.01,Store C,Wholesale,0.15,2019.8805,Online,WINTER15,0
+2023-11-23,North,Phone,10,285.87,Store B,Wholesale,0.15,2429.895,Credit Card,FREESHIP,0
+2024-12-22,Central,Laptop,18,1178.24,Store A,Wholesale,0.1,19087.488,Credit Card,FREESHIP,0
+2025-01-17,West,Chair,8,77.2,Store A,Retail,0.1,555.84,Credit Card,WINTER15,0
+2023-10-29,West,Tablet,2,299.96,Store B,Retail,0.0,599.92,Credit Card,,0
+2024-04-27,West,Desk,6,136.35,Store A,Retail,0.0,818.1,Credit Card,,0
+2023-09-27,South,Phone,27,544.5,Store A,Wholesale,0.1,13231.35,Online,FREESHIP,0
+2023-08-21,Central,Chair,8,246.95,Store C,Retail,0.0,1975.6,Debit Card,,0
+2024-02-09,West,Tablet,44,176.03,Store B,Wholesale,0.15,6583.522,Online,,0
+2023-06-21,Central,Tablet,3,436.96,Store A,Retail,0.0,1310.88,Gift Card,,0
+2025-04-06,East,Laptop,1,1018.57,Store B,Retail,0.05,967.6415,Credit Card,,0
+2024-03-05,North,Laptop,11,828.28,Store B,Wholesale,0.05,8655.526,Gift Card,SAVE10,0
+2024-07-02,Central,Tablet,16,224.66,Store A,Wholesale,0.0,3594.56,Debit Card,,0
+2024-12-11,East,Phone,22,593.37,Store D,Wholesale,0.05,12401.433,Cash,SAVE10,0
+2023-11-07,Central,Phone,24,635.82,Store D,Wholesale,0.1,13733.712,Gift Card,FREESHIP,0
+2023-10-03,West,Monitor,8,688.86,Store A,Retail,0.1,4959.792,Gift Card,,0
+2024-06-11,North,Monitor,10,199.4,Store C,Retail,0.0,1994.0,Online,,0
+2025-05-07,North,Laptop,8,779.36,Store A,Retail,0.05,5923.136,Credit Card,,0
+2023-02-01,East,Phone,27,189.93,Store B,Wholesale,0.15,4358.8935,Debit Card,,0
+2024-12-06,North,Laptop,19,900.27,Store A,Wholesale,0.1,15394.617,Online,FREESHIP,0
+2024-02-24,Central,Chair,16,258.46,Store D,Wholesale,0.05,3928.592,Debit Card,SAVE10,0
+2025-04-04,West,Tablet,8,215.76,Store C,Retail,0.0,1726.08,Gift Card,,0
+2025-04-24,West,Chair,40,277.17,Store A,Wholesale,0.1,9978.12,Gift Card,,0
+2023-04-21,East,Desk,5,137.37,Store A,Retail,0.0,686.85,Credit Card,,0
+2023-02-28,Central,Monitor,46,513.24,Store B,Wholesale,0.05,22428.588,Online,,0
+2024-02-19,North,Desk,19,421.2,Store C,Wholesale,0.1,7202.52,Credit Card,,0
+2024-11-18,South,Phone,35,170.37,Store A,Wholesale,0.05,5664.8025,Debit Card,FREESHIP,0
+2025-02-20,Central,Tablet,24,279.78,Store D,Wholesale,0.15,5707.512,Credit Card,WINTER15,0
+2024-08-22,Central,Phone,9,359.72,Store B,Wholesale,0.0,3237.48,Debit Card,,0
+2024-11-28,South,Phone,31,642.96,Store A,Wholesale,0.15,16941.996,Credit Card,FREESHIP,0
+2023-05-27,West,Phone,1,102.59,Store C,Retail,0.05,97.4605,Online,SAVE10,0
+2023-06-22,North,Chair,32,178.37,Store C,Wholesale,0.15,4851.664,Credit Card,,0
+2023-02-08,West,Chair,6,289.08,Store D,Wholesale,0.1,1561.032,Online,WINTER15,0
+2024-12-11,South,Tablet,1,233.32,Store A,Retail,0.05,221.654,Credit Card,FREESHIP,0
+2024-09-02,East,Chair,4,81.78,Store C,Retail,0.15,278.052,Gift Card,,0
+2023-01-20,West,Phone,28,491.11,Store A,Wholesale,0.15,11688.418,Debit Card,SAVE10,0
+2024-10-17,East,Phone,6,126.53,Store A,Wholesale,0.0,759.18,Online,,0
+2023-05-07,East,Chair,47,55.9,Store A,Wholesale,0.05,2495.935,Online,,0
+2024-12-18,Central,Laptop,11,773.08,Store A,Wholesale,0.1,7653.492,Cash,FREESHIP,0
+2025-05-01,South,Chair,4,293.72,Store C,Retail,0.0,1174.88,Cash,,0
+2023-01-14,Central,Chair,37,45.39,Store D,Wholesale,0.15,1427.5155,Credit Card,FREESHIP,0
+2024-10-21,Central,Phone,1,568.74,Store A,Retail,0.1,511.866,Cash,SAVE10,0
+2024-03-12,North,Chair,3,148.11,Store C,Retail,0.1,399.897,Online,,0
+2023-10-02,North,Tablet,5,437.57,Store C,Retail,0.05,2078.4575,Debit Card,,0
+2024-03-07,Central,Chair,15,57.0,Store A,Wholesale,0.15,726.75,Cash,,0
+2024-08-05,South,Chair,3,210.65,Store B,Retail,0.0,631.95,Cash,,0
+2024-03-27,South,Laptop,41,965.21,Store B,Wholesale,0.0,39573.61,Online,,0
+2025-06-13,East,Desk,6,408.32,Store C,Retail,0.1,2204.928,Online,WINTER15,0
+2025-04-26,Central,Chair,36,367.11,Store A,Wholesale,0.0,13215.96,Credit Card,,0
+2023-09-04,South,Phone,10,352.5,Store B,Wholesale,0.15,2996.25,Credit Card,,0
+2025-05-27,South,Desk,7,347.56,Store D,Wholesale,0.0,2432.92,Cash,,0
+2024-09-10,West,Tablet,26,258.07,Store D,Wholesale,0.0,6709.82,Online,,0
+2024-04-10,Central,Phone,11,517.63,Store B,Wholesale,0.0,5693.93,Credit Card,,0
+2025-04-29,Central,Chair,8,71.88,Store B,Retail,0.05,546.288,Cash,,0
+2023-04-20,South,Phone,17,494.23,Store A,Wholesale,0.0,8401.91,Credit Card,,0
+2024-10-10,West,Tablet,3,486.26,Store C,Retail,0.0,1458.78,Online,,0
+2024-07-20,Central,Tablet,10,185.99,Store B,Retail,0.15,1580.915,Gift Card,SAVE10,0
+2024-11-04,Central,Monitor,4,363.31,Store B,Retail,0.15,1235.254,Gift Card,,0
+2024-04-08,North,Monitor,40,756.67,Store B,Wholesale,0.1,27240.12,Debit Card,,0
+2024-10-09,South,Phone,50,457.55,Store C,Wholesale,0.15,19445.875,Gift Card,SAVE10,0
+2024-12-11,West,Monitor,50,459.71,Store C,Wholesale,0.1,20686.95,Debit Card,,0
+2023-10-20,East,Tablet,1,195.96,Store A,Retail,0.15,166.566,Credit Card,FREESHIP,0
+2023-10-21,North,Monitor,27,725.4,Store A,Wholesale,0.0,19585.8,Credit Card,,0
+2025-01-27,South,Chair,5,295.64,Store C,Retail,0.0,1478.2,Debit Card,,0
+2024-03-02,Central,Tablet,44,450.16,Store B,Wholesale,0.15,16835.984,Cash,,0
+2023-08-19,West,Tablet,17,231.79,Store C,Wholesale,0.0,3940.43,Debit Card,,0
+2023-07-11,West,Tablet,3,341.91,Store A,Retail,0.0,1025.73,Credit Card,,0
+2024-12-27,North,Tablet,47,234.44,Store D,Wholesale,0.15,9365.878,Online,WINTER15,0
+2023-03-16,South,Monitor,7,543.86,Store A,Retail,0.0,3807.02,Cash,,0
+2025-06-23,East,Phone,9,553.03,Store B,Retail,0.15,4230.6795,Online,,1
+2024-11-15,South,Phone,25,309.75,Store C,Wholesale,0.15,6582.1875,Credit Card,FREESHIP,0
+2023-09-20,South,Chair,33,212.16,Store D,Wholesale,0.05,6651.216,Credit Card,,0
+2023-11-25,Central,Chair,9,100.37,Store A,Wholesale,0.1,812.997,Debit Card,FREESHIP,0
+2024-12-02,North,Desk,46,495.55,Store B,Wholesale,0.0,22795.3,Gift Card,,0
+2023-01-25,East,Desk,10,498.32,Store A,Retail,0.15,4235.72,Online,,0
+2024-04-06,East,Chair,44,40.61,Store A,Wholesale,0.1,1608.156,Debit Card,,0
+2025-05-18,Central,Laptop,33,674.2,Store A,Wholesale,0.15,18911.31,Credit Card,FREESHIP,1
+2023-06-10,North,Chair,14,135.71,Store B,Wholesale,0.15,1614.949,Debit Card,,0
+2025-06-06,East,Monitor,5,563.72,Store D,Wholesale,0.1,2536.74,Debit Card,SAVE10,0
+2023-03-29,West,Desk,9,111.2,Store D,Retail,0.0,1000.8,Debit Card,,0
+2023-09-16,South,Phone,40,353.7,Store C,Wholesale,0.05,13440.6,Online,,0
+2023-03-10,South,Desk,20,87.03,Store B,Wholesale,0.1,1566.54,Credit Card,,0
+2023-11-22,East,Desk,25,576.44,Store C,Wholesale,0.05,13690.45,Credit Card,WINTER15,0
+2025-03-15,West,Phone,35,354.57,Store B,Wholesale,0.05,11789.4525,Credit Card,,0
+2024-07-18,West,Laptop,4,573.75,Store A,Retail,0.1,2065.5,Online,,1
+2023-03-19,Central,Tablet,18,464.4,Store C,Wholesale,0.1,7523.28,Debit Card,,0
+2024-07-06,Central,Desk,5,106.31,Store B,Retail,0.0,531.55,Online,,0
+2024-01-08,West,Chair,37,71.85,Store D,Wholesale,0.05,2525.5275,Debit Card,SAVE10,0
+2024-08-02,Central,Chair,8,108.86,Store C,Retail,0.05,827.336,Credit Card,WINTER15,0
+2024-11-15,Central,Laptop,6,437.74,Store B,Retail,0.15,2232.474,Debit Card,FREESHIP,0
+2023-10-08,South,Tablet,2,316.33,Store B,Retail,0.0,632.66,Online,,0
+2024-06-12,Central,Desk,13,280.74,Store B,Wholesale,0.05,3467.139,Gift Card,FREESHIP,0
+2023-10-15,South,Phone,26,496.14,Store B,Wholesale,0.1,11609.676,Cash,WINTER15,0
+2023-08-04,West,Chair,3,269.96,Store B,Retail,0.0,809.88,Credit Card,,0
+2023-02-27,Central,Phone,5,620.99,Store B,Retail,0.0,3104.95,Gift Card,,0
+2024-04-27,North,Tablet,16,356.82,Store D,Wholesale,0.05,5423.664,Online,,0
+2024-12-03,East,Phone,4,387.49,Store B,Retail,0.15,1317.466,Credit Card,FREESHIP,0
+2025-04-26,North,Laptop,37,989.53,Store B,Wholesale,0.0,36612.61,Cash,,0
+2024-09-09,North,Chair,7,297.55,Store D,Wholesale,0.05,1978.7075,Debit Card,,0
+2024-05-08,East,Monitor,11,465.08,Store B,Wholesale,0.05,4860.086,Online,,0
+2025-05-29,West,Laptop,1,841.29,Store B,Retail,0.0,841.29,Cash,,1
+2024-11-01,Central,Laptop,5,1076.73,Store B,Retail,0.1,4845.285,Debit Card,WINTER15,0
+2023-10-10,East,Tablet,40,330.87,Store A,Wholesale,0.05,12573.06,Debit Card,SAVE10,0
+2023-12-19,East,Monitor,49,815.99,Store A,Wholesale,0.05,37984.3345,Cash,FREESHIP,0
+2025-03-15,East,Desk,5,488.49,Store C,Wholesale,0.15,2076.0825,Credit Card,,0
+2024-09-06,North,Desk,7,379.96,Store A,Retail,0.0,2659.72,Cash,,0
+2024-09-03,Central,Laptop,9,593.11,Store A,Retail,0.0,5337.99,Cash,,0
+2024-06-12,West,Chair,2,418.71,Store C,Retail,0.1,753.678,Online,,0
+2024-02-09,South,Desk,40,551.56,Store A,Wholesale,0.1,19856.16,Gift Card,WINTER15,0
+2023-10-11,Central,Phone,9,158.56,Store B,Retail,0.05,1355.688,Cash,SAVE10,0
+2023-04-30,Central,Monitor,29,557.32,Store D,Wholesale,0.1,14546.052,Debit Card,,0
+2025-03-05,East,Desk,4,415.84,Store B,Retail,0.05,1580.192,Cash,FREESHIP,0
+2023-12-28,North,Chair,6,45.79,Store D,Retail,0.15,233.529,Cash,WINTER15,0
+2023-12-29,East,Phone,17,229.17,Store A,Wholesale,0.05,3701.0955,Gift Card,FREESHIP,0
+2023-08-23,South,Phone,8,437.6,Store B,Retail,0.1,3150.72,Cash,,0
+2023-02-13,East,Monitor,22,508.84,Store B,Wholesale,0.15,9515.308,Gift Card,,0
+2023-10-14,West,Phone,1,376.36,Store A,Retail,0.0,376.36,Debit Card,,0
+2023-06-28,North,Desk,7,361.17,Store B,Retail,0.0,2528.19,Cash,,0
+2023-09-23,South,Phone,32,215.79,Store A,Wholesale,0.15,5869.488,Credit Card,SAVE10,0
+2025-05-24,East,Desk,22,488.33,Store B,Wholesale,0.1,9668.934,Online,,0
+2023-07-20,Central,Phone,45,384.35,Store A,Wholesale,0.1,15566.175,Credit Card,,0
+2023-11-04,Central,Phone,5,362.1,Store A,Retail,0.1,1629.45,Credit Card,FREESHIP,0
+2023-12-09,East,Phone,27,577.05,Store B,Wholesale,0.15,13243.2975,Credit Card,SAVE10,0
+2024-08-12,East,Chair,8,375.3,Store D,Retail,0.0,3002.4,Credit Card,,0
+2024-10-08,Central,Tablet,30,442.58,Store C,Wholesale,0.0,13277.4,Debit Card,,0
+2023-08-22,West,Phone,28,511.34,Store C,Wholesale,0.05,13601.644,Credit Card,,0
+2023-06-21,North,Phone,10,215.81,Store C,Wholesale,0.05,2050.195,Gift Card,,0
+2025-06-18,North,Desk,10,118.51,Store C,Retail,0.1,1066.59,Gift Card,SAVE10,0
+2023-11-13,West,Phone,1,464.95,Store B,Retail,0.15,395.2075,Debit Card,FREESHIP,0
+2024-05-02,Central,Desk,9,130.91,Store D,Retail,0.05,1119.2805,Credit Card,,0
+2024-10-13,East,Tablet,4,425.79,Store C,Retail,0.0,1703.16,Gift Card,,0
+2023-09-24,North,Laptop,39,357.07,Store B,Wholesale,0.15,11836.8705,Credit Card,,0
+2024-05-03,Central,Phone,17,326.45,Store C,Wholesale,0.1,4994.685,Online,,0
+2023-06-17,West,Chair,9,324.64,Store D,Retail,0.15,2483.496,Cash,,0
+2024-12-02,West,Phone,3,259.28,Store B,Retail,0.1,700.056,Credit Card,FREESHIP,0
+2023-10-06,East,Monitor,2,369.02,Store B,Retail,0.05,701.138,Gift Card,FREESHIP,0
+2023-01-09,North,Phone,6,355.03,Store B,Retail,0.1,1917.162,Credit Card,,0
+2025-05-13,North,Monitor,5,727.56,Store A,Retail,0.15,3092.13,Debit Card,SAVE10,0
+2025-02-25,East,Chair,2,226.06,Store D,Retail,0.15,384.302,Gift Card,SAVE10,0
+2024-11-28,Central,Tablet,12,216.26,Store A,Wholesale,0.1,2335.608,Online,SAVE10,0
+2025-06-27,West,Laptop,5,846.99,Store D,Retail,0.1,3811.455,Debit Card,FREESHIP,0
+2023-02-13,West,Chair,8,52.02,Store C,Retail,0.1,374.544,Online,WINTER15,0
+2025-02-16,North,Chair,19,143.28,Store C,Wholesale,0.1,2450.088,Online,SAVE10,0
+2023-12-22,East,Tablet,7,304.41,Store A,Wholesale,0.1,1917.783,Credit Card,FREESHIP,0
+2024-12-14,East,Desk,10,551.25,Store B,Retail,0.05,5236.875,Debit Card,,0
+2023-06-08,Central,Desk,3,533.27,Store B,Retail,0.05,1519.8195,Online,,0
+2024-09-27,West,Phone,8,521.15,Store C,Retail,0.0,4169.2,Credit Card,,0
+2024-02-24,North,Chair,1,96.84,Store B,Retail,0.1,87.156,Online,SAVE10,0
+2024-08-07,East,Chair,19,260.41,Store B,Wholesale,0.05,4700.4005,Debit Card,FREESHIP,0
+2023-08-02,Central,Chair,7,347.92,Store D,Retail,0.1,2191.896,Online,,0
+2024-09-23,North,Phone,2,155.67,Store A,Retail,0.0,311.34,Gift Card,,0
+2023-07-17,South,Chair,2,325.34,Store C,Retail,0.05,618.146,Online,,0
+2024-12-20,Central,Monitor,3,537.71,Store A,Retail,0.1,1451.817,Debit Card,SAVE10,0
+2023-11-19,Central,Chair,6,261.41,Store D,Retail,0.05,1490.037,Online,,0
+2025-02-23,West,Chair,1,413.1,Store B,Retail,0.1,371.79,Gift Card,FREESHIP,0
+2025-06-30,South,Desk,49,498.73,Store A,Wholesale,0.15,20772.1045,Cash,,0
+2024-08-07,North,Tablet,10,214.95,Store A,Retail,0.0,2149.5,Credit Card,,0
+2024-08-07,Central,Desk,49,430.62,Store C,Wholesale,0.15,17935.323,Online,SAVE10,0
+2024-10-19,West,Phone,6,583.89,Store B,Retail,0.0,3503.34,Cash,,0
+2023-05-04,South,Tablet,29,140.57,Store C,Wholesale,0.05,3872.7035,Cash,,0
+2024-08-01,East,Laptop,8,989.91,Store A,Retail,0.05,7523.316,Online,,0
+2024-03-18,East,Desk,7,179.66,Store A,Retail,0.1,1131.858,Debit Card,FREESHIP,0
+2024-12-15,North,Laptop,10,1197.52,Store B,Retail,0.1,10777.68,Online,FREESHIP,0
+2023-09-30,East,Monitor,6,307.63,Store D,Retail,0.0,1845.78,Online,,0
+2025-02-27,Central,Desk,7,556.8,Store B,Wholesale,0.05,3702.72,Debit Card,SAVE10,0
+2023-06-09,Central,Monitor,5,189.2,Store A,Retail,0.05,898.7,Gift Card,,0
+2024-04-05,East,Desk,9,305.33,Store C,Retail,0.05,2610.5715,Debit Card,,0
+2024-12-16,East,Monitor,4,708.76,Store D,Retail,0.1,2551.536,Credit Card,FREESHIP,1
+2024-11-01,North,Tablet,11,127.25,Store C,Wholesale,0.15,1189.7875,Gift Card,SAVE10,0
+2023-08-25,East,Tablet,10,190.84,Store C,Wholesale,0.05,1812.98,Debit Card,,0
+2024-12-30,South,Laptop,6,931.66,Store B,Retail,0.1,5030.964,Credit Card,FREESHIP,0
+2024-05-28,North,Phone,9,622.01,Store A,Retail,0.0,5598.09,Gift Card,,0
+2024-02-07,North,Chair,19,184.02,Store B,Wholesale,0.1,3146.742,Debit Card,,0
+2023-11-16,East,Tablet,4,447.78,Store B,Retail,0.1,1612.008,Credit Card,SAVE10,0
+2024-06-20,East,Tablet,15,240.65,Store D,Wholesale,0.1,3248.775,Online,,0
+2023-05-02,Central,Phone,7,266.84,Store A,Retail,0.05,1774.486,Credit Card,,0
+2024-10-14,South,Tablet,10,354.44,Store C,Retail,0.05,3367.18,Credit Card,,0
+2024-09-02,West,Phone,43,357.82,Store B,Wholesale,0.1,13847.634,Debit Card,,0
+2024-02-01,North,Desk,5,571.61,Store A,Retail,0.05,2715.1475,Online,FREESHIP,0
+2023-07-27,North,Monitor,25,760.74,Store D,Wholesale,0.15,16165.725,Online,,0
+2025-03-05,West,Laptop,10,805.74,Store B,Retail,0.05,7654.53,Debit Card,,0
+2023-02-09,East,Chair,7,413.45,Store D,Retail,0.05,2749.4425,Gift Card,WINTER15,0
+2025-02-22,North,Chair,8,82.43,Store A,Retail,0.0,659.44,Credit Card,,0
+2024-12-07,North,Chair,10,394.83,Store D,Retail,0.1,3553.47,Online,FREESHIP,0
+2024-02-28,North,Desk,10,172.55,Store B,Wholesale,0.1,1552.95,Gift Card,,0
+2025-03-26,West,Phone,50,311.25,Store A,Wholesale,0.15,13228.125,Online,FREESHIP,0
+2023-06-13,East,Desk,14,122.41,Store C,Wholesale,0.0,1713.74,Debit Card,,0
+2023-02-22,South,Desk,3,577.45,Store C,Retail,0.05,1645.7325,Online,SAVE10,0
+2023-01-13,Central,Desk,10,405.9,Store B,Retail,0.1,3653.1,Gift Card,WINTER15,0
+2024-09-07,South,Chair,8,89.86,Store B,Wholesale,0.0,718.88,Debit Card,,0
+2023-05-29,West,Tablet,7,497.62,Store D,Retail,0.05,3309.173,Gift Card,FREESHIP,0
+2024-11-07,West,Monitor,1,242.39,Store C,Retail,0.05,230.2705,Debit Card,WINTER15,0
+2024-01-24,West,Monitor,5,400.57,Store D,Retail,0.1,1802.565,Debit Card,SAVE10,0
+2023-08-03,North,Chair,49,259.94,Store C,Wholesale,0.1,11463.354,Gift Card,,0
+2024-03-13,South,Chair,41,216.04,Store B,Wholesale,0.15,7528.994,Credit Card,SAVE10,0
+2025-04-07,West,Phone,45,538.2,Store C,Wholesale,0.15,20586.15,Cash,FREESHIP,0
+2024-09-22,East,Tablet,17,382.21,Store B,Wholesale,0.05,6172.6915,Online,FREESHIP,0
+2023-11-04,East,Chair,44,403.85,Store A,Wholesale,0.15,15103.99,Credit Card,WINTER15,0
+2025-05-03,West,Desk,45,292.55,Store D,Wholesale,0.15,11190.0375,Online,,0
+2024-04-18,East,Monitor,25,551.97,Store C,Wholesale,0.0,13799.25,Credit Card,,0
+2023-12-06,Central,Tablet,29,358.07,Store B,Wholesale,0.15,8826.4255,Credit Card,FREESHIP,0
+2024-02-03,North,Phone,5,327.63,Store C,Retail,0.0,1638.15,Online,,0
+2024-04-07,South,Monitor,4,791.95,Store B,Retail,0.1,2851.02,Credit Card,FREESHIP,1
+2024-05-09,North,Tablet,6,174.45,Store B,Retail,0.1,942.03,Gift Card,,0
+2024-06-12,North,Chair,1,140.95,Store C,Retail,0.0,140.95,Online,,0
+2025-06-11,East,Laptop,10,994.72,Store A,Retail,0.05,9449.84,Online,,0
+2023-07-25,South,Phone,5,162.95,Store B,Retail,0.15,692.5375,Cash,SAVE10,0
+2023-04-15,East,Phone,4,194.2,Store B,Retail,0.0,776.8,Online,,0
+2024-07-07,North,Desk,32,253.39,Store B,Wholesale,0.15,6892.208,Cash,FREESHIP,0

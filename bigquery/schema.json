@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Date",
+    "type": "DATE",
+    "mode": "REQUIRED",
+    "description": "Transaction date (YYYY-MM-DD)"
+  },
+  {
+    "name": "Region",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Sales region: North, South, East, West, Central"
+  },
+  {
+    "name": "Product",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Product name: Laptop, Phone, Desk, Chair, Monitor, Tablet"
+  },
+  {
+    "name": "Quantity",
+    "type": "INTEGER",
+    "mode": "REQUIRED",
+    "description": "Number of units sold in the transaction"
+  },
+  {
+    "name": "UnitPrice",
+    "type": "FLOAT",
+    "mode": "REQUIRED",
+    "description": "Price per unit before discount (USD)"
+  },
+  {
+    "name": "StoreLocation",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Store identifier: Store A, Store B, Store C, Store D"
+  },
+  {
+    "name": "CustomerType",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Customer segment: Retail or Wholesale"
+  },
+  {
+    "name": "Discount",
+    "type": "FLOAT",
+    "mode": "REQUIRED",
+    "description": "Discount rate applied (0.00 = no discount, 0.15 = 15% off)"
+  },
+  {
+    "name": "TotalPrice",
+    "type": "FLOAT",
+    "mode": "REQUIRED",
+    "description": "Final transaction value: Quantity * UnitPrice * (1 - Discount)"
+  },
+  {
+    "name": "PaymentMethod",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Payment method: Cash, Credit Card, Debit Card, Online, Gift Card"
+  },
+  {
+    "name": "Promotion",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Promotion code applied: FREESHIP, SAVE10, WINTER15, or NULL"
+  },
+  {
+    "name": "Returned",
+    "type": "INTEGER",
+    "mode": "REQUIRED",
+    "description": "Return flag: 0 = not returned, 1 = returned"
+  }
+]
