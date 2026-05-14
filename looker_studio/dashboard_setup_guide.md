@@ -1,4 +1,9 @@
 # Looker Studio Dashboard — Build Guide
+
+> **Audience:** You (the student). Follow these steps exactly in order to
+> replicate the dashboard that matches the BigQuery data loaded in the
+> previous step.
+
 ---
 
 ## Pre-flight checklist
@@ -228,6 +233,16 @@ Repeat the following steps for each of the 3 scorecards:
 
 ---
 
+## Part 13 — Share the dashboard
+
+1. Click the **Share** button (top right, blue).
+2. Under **"Manage access"**, choose one of:
+   - **"Anyone with the link can view"** ← easiest for course submission
+   - Add your professor/TA's email directly
+3. Copy the shareable URL.
+4. Paste the URL into your course submission form / README.
+
+---
 
 ## Appendix — Field reference
 

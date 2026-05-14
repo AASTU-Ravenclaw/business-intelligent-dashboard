@@ -14,17 +14,18 @@ An end-to-end Business Intelligence pipeline built for a university course. Raw 
 
 ```
 bi-dashboard-project/
-├── README.md                          ← You are here
+├── README.md                          
 ├── .gitignore
 ├── data/
-│   ├── generate_sales_data.py         ← Python script: generates sales_data.csv
-│   └── sales_data.csv                 ← Pre-generated 500-row dataset
+│   ├── clean_data.py                  ← Python script: cleans and validates data
+│   ├── fetch_google_sheet.py          ← Python script: fetches data from Google Sheets
+│   └── sales_data.csv                 ← Downloaded dataset
 ├── bigquery/
 │   ├── schema.json                    ← BigQuery table schema (used by load_data.sh)
 │   ├── create_table.sql               ← DDL: creates the dataset + transactions table
 │   ├── validate_data.sql              ← Integrity checks (nulls, row count, outliers)
 │   ├── aggregations.sql               ← 12 business queries powering the dashboard
-│   └── load_data.sh                   ← Shell script: loads CSV → BigQuery via bq CLI
+│   └── load_data.py                   ← Python script: loads CSV → BigQuery via API
 ├── looker_studio/
 │   └── dashboard_setup_guide.md       ← Step-by-step UI guide to build the dashboard
 └── config/
@@ -70,19 +71,19 @@ BQ_TABLE=transactions
 BQ_LOCATION=US
 GOOGLE_APPLICATION_CREDENTIALS=/absolute/path/to/your-service-account-key.json
 DATA_FILE=data/sales_data.csv
+GOOGLE_SHEET_URL=https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/export?format=csv&gid=YOUR_GID
 ```
 
 ### Step 3 — Set up Google Cloud (first time only)
 
 Follow the numbered guide in **[📋 GCP Setup Guide](#-gcp-setup-guide)** below.
 
-### Step 4 — (Optional) Regenerate the dataset
+### Step 4 — Run the ETL Pipeline
 
-The repo already ships with `data/sales_data.csv` (500 rows). To create a
-larger or different dataset:
+To download the latest sales data directly from your public Google Sheet, clean it, and load it into BigQuery, simply run:
 
 ```bash
-python3 data/generate_sales_data.py --rows 1000 --output data/sales_data.csv
+python3 main.py
 ```
 
 ### Step 5 — Create the BigQuery table
@@ -92,11 +93,12 @@ In the BigQuery console ([console.cloud.google.com/bigquery](https://console.clo
 1. Click **"+ Create dataset"** → Dataset ID: `sales_data`, Location: `US`.
 2. Open the **Query editor**, paste the contents of `bigquery/create_table.sql`, and click **Run**.
 
-### Step 6 — Load data into BigQuery
+### Step 6 — (Optional) Load data into BigQuery Manually
+
+If you don't use `main.py`, you can manually load the cleaned data:
 
 ```bash
-chmod +x bigquery/load_data.sh
-./bigquery/load_data.sh
+python3 bigquery/load_data.py
 ```
 
 The script will authenticate, create the dataset if missing, and load the CSV.

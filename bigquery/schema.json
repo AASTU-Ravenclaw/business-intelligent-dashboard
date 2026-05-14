@@ -70,5 +70,11 @@
     "type": "INTEGER",
     "mode": "REQUIRED",
     "description": "Return flag: 0 = not returned, 1 = returned"
+  },
+  {
+    "name": "OrderID",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Unique identifier for the order"
   }
 ]

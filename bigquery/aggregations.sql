@@ -1,8 +1,3 @@
--- ══════════════════════════════════════════════════════════════════════════════
---  aggregations.sql
---  Key business intelligence queries powering the Looker Studio dashboard.
---  All queries use standard (non-legacy) BigQuery SQL.
--- ══════════════════════════════════════════════════════════════════════════════
 
 -- ── 1. KPI Scorecards ──────────────────────────────────────────────────────────
 --  Total Revenue, Total Units Sold, Number of Transactions, Return Rate
